@@ -1,0 +1,1833 @@
+fileFormatVersion: 2
+guid: 821f35f59ffe74149b4ca10426902d36
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -5947700163855202984
+    second: wizardshit_0
+  - first:
+      213: -3035640480976732694
+    second: wizardshit_1
+  - first:
+      213: -2686771802629621143
+    second: wizardshit_2
+  - first:
+      213: -4593837929080886657
+    second: wizardshit_3
+  - first:
+      213: 3327043406025260269
+    second: wizardshit_4
+  - first:
+      213: 6425239305551641031
+    second: wizardshit_5
+  - first:
+      213: -3654656556931641546
+    second: wizardshit_6
+  - first:
+      213: 6465591032929669966
+    second: wizardshit_7
+  - first:
+      213: -1438430901650000437
+    second: wizardshit_8
+  - first:
+      213: 2023837127965415372
+    second: wizardshit_9
+  - first:
+      213: -9167941386596572329
+    second: wizardshit_10
+  - first:
+      213: -394676611474940744
+    second: wizardshit_11
+  - first:
+      213: -8204020586504504887
+    second: wizardshit_12
+  - first:
+      213: -3330834542227465736
+    second: wizardshit_13
+  - first:
+      213: -326884961541205430
+    second: wizardshit_14
+  - first:
+      213: 2935675763249022495
+    second: wizardshit_15
+  - first:
+      213: -3178789588003570136
+    second: wizardshit_16
+  - first:
+      213: 3747852382763808572
+    second: wizardshit_17
+  - first:
+      213: -2476307883160411312
+    second: wizardshit_18
+  - first:
+      213: 3956933202451432031
+    second: wizardshit_19
+  - first:
+      213: 1192561479912629538
+    second: wizardshit_20
+  - first:
+      213: 3218518403848748774
+    second: wizardshit_21
+  - first:
+      213: -1230662540349865836
+    second: wizardshit_22
+  - first:
+      213: -2697974055541879962
+    second: wizardshit_23
+  - first:
+      213: 1205150909390502040
+    second: wizardshit_24
+  - first:
+      213: -7992769455536938989
+    second: wizardshit_25
+  - first:
+      213: -3238002815414760386
+    second: wizardshit_26
+  - first:
+      213: -477426102678675574
+    second: wizardshit_27
+  - first:
+      213: 7845133668911895887
+    second: wizardshit_28
+  - first:
+      213: -5366622978801409732
+    second: wizardshit_29
+  - first:
+      213: -6840212819786258579
+    second: wizardshit_30
+  - first:
+      213: -7122606109745705811
+    second: wizardshit_31
+  - first:
+      213: -5214286221479462553
+    second: wizardshit_32
+  - first:
+      213: 3426401364821666275
+    second: wizardshit_33
+  - first:
+      213: 2215716438205543586
+    second: wizardshit_34
+  - first:
+      213: 6911583412021293577
+    second: wizardshit_35
+  - first:
+      213: -90551117599629765
+    second: wizardshit_36
+  - first:
+      213: 8707441335791191838
+    second: wizardshit_37
+  - first:
+      213: 276409200329342468
+    second: wizardshit_38
+  - first:
+      213: -1182805635577716678
+    second: wizardshit_39
+  - first:
+      213: -3892958126178085474
+    second: wizardshit_40
+  - first:
+      213: -4869256480477216328
+    second: wizardshit_41
+  - first:
+      213: 2837507846722457548
+    second: wizardshit_42
+  - first:
+      213: 2932385668954935924
+    second: wizardshit_43
+  - first:
+      213: -8145238663309175077
+    second: wizardshit_44
+  - first:
+      213: 7013597383018179539
+    second: wizardshit_45
+  - first:
+      213: 4353827531343212439
+    second: wizardshit_46
+  - first:
+      213: -511772240287187265
+    second: wizardshit_47
+  - first:
+      213: -94379497772143959
+    second: wizardshit_48
+  - first:
+      213: -6686829008822551350
+    second: wizardshit_49
+  - first:
+      213: 7239170607536634742
+    second: wizardshit_50
+  - first:
+      213: -9106018399818875830
+    second: wizardshit_51
+  - first:
+      213: -7987292045258371077
+    second: wizardshit_52
+  - first:
+      213: 439918787717258634
+    second: wizardshit_53
+  - first:
+      213: 8459176900613254589
+    second: wizardshit_54
+  - first:
+      213: -5605533830363495707
+    second: wizardshit_55
+  - first:
+      213: 411717070011420270
+    second: wizardshit_56
+  - first:
+      213: -3297432583102894137
+    second: wizardshit_57
+  - first:
+      213: -7164556049063190744
+    second: wizardshit_58
+  - first:
+      213: -7262245024302298645
+    second: wizardshit_59
+  - first:
+      213: 6935013919002111706
+    second: wizardshit_60
+  - first:
+      213: 316024362817930018
+    second: wizardshit_61
+  - first:
+      213: -1019752698618591893
+    second: wizardshit_62
+  - first:
+      213: -1917152532912217274
+    second: wizardshit_63
+  - first:
+      213: -7067536325602437493
+    second: wizardshit_64
+  - first:
+      213: -7157237931117006831
+    second: wizardshit_65
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 400
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: wizardshit_0
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 0
+        width: 417
+        height: 501
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 855c0e69636857da0800000000000000
+      internalID: -5947700163855202984
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wizardshit_1
+      rect:
+        serializedVersion: 2
+        x: 410
+        y: 489
+        width: 17
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aedf599e01d3fd5d0800000000000000
+      internalID: -3035640480976732694
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wizardshit_2
+      rect:
+        serializedVersion: 2
+        x: 430
+        y: 486
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 96ab9b7d74ba6bad0800000000000000
+      internalID: -2686771802629621143
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wizardshit_3
+      rect:
+        serializedVersion: 2
+        x: 442
+        y: 476
+        width: 48
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f7aea612eb86f30c0800000000000000
+      internalID: -4593837929080886657
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wizardshit_4
+      rect:
+        serializedVersion: 2
+        x: 400
+        y: 434
+        width: 11
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: decf070b9580c2e20800000000000000
+      internalID: 3327043406025260269
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wizardshit_5
+      rect:
+        serializedVersion: 2
+        x: 423
+        y: 427
+        width: 26
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7c978442b190b2950800000000000000
+      internalID: 6425239305551641031
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wizardshit_6
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 406
+        width: 19
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 63f8904893d084dc0800000000000000
+      internalID: -3654656556931641546
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wizardshit_7
+      rect:
+        serializedVersion: 2
+        x: 408
+        y: 420
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e4359bcc9c46ab950800000000000000
+      internalID: 6465591032929669966
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wizardshit_8
+      rect:
+        serializedVersion: 2
+        x: 421
+        y: 427
+        width: 11
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc5f43157baa90ce0800000000000000
+      internalID: -1438430901650000437
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wizardshit_9
+      rect:
+        serializedVersion: 2
+        x: 422
+        y: 413
+        width: 10
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cc710a7252d161c10800000000000000
+      internalID: 2023837127965415372
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wizardshit_10
+      rect:
+        serializedVersion: 2
+        x: 431
+        y: 421
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7532f4af1ede4c080800000000000000
+      internalID: -9167941386596572329
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wizardshit_11
+      rect:
+        serializedVersion: 2
+        x: 433
+        y: 416
+        width: 16
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8bc91e386b3d58af0800000000000000
+      internalID: -394676611474940744
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wizardshit_12
+      rect:
+        serializedVersion: 2
+        x: 412
+        y: 367
+        width: 25
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9c9386b4eb6752e80800000000000000
+      internalID: -8204020586504504887
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wizardshit_13
+      rect:
+        serializedVersion: 2
+        x: 427
+        y: 395
+        width: 18
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8f95ee0a1af76c1d0800000000000000
+      internalID: -3330834542227465736
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wizardshit_14
+      rect:
+        serializedVersion: 2
+        x: 430
+        y: 406
+        width: 13
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a425be00cdba67bf0800000000000000
+      internalID: -326884961541205430
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wizardshit_15
+      rect:
+        serializedVersion: 2
+        x: 430
+        y: 371
+        width: 33
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f168e248d8d9db820800000000000000
+      internalID: 2935675763249022495
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wizardshit_16
+      rect:
+        serializedVersion: 2
+        x: 431
+        y: 365
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 82e365f26bba2e3d0800000000000000
+      internalID: -3178789588003570136
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wizardshit_17
+      rect:
+        serializedVersion: 2
+        x: 441
+        y: 356
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c37fc3992eb030430800000000000000
+      internalID: 3747852382763808572
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wizardshit_18
+      rect:
+        serializedVersion: 2
+        x: 446
+        y: 400
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 05369bda91362add0800000000000000
+      internalID: -2476307883160411312
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wizardshit_19
+      rect:
+        serializedVersion: 2
+        x: 455
+        y: 381
+        width: 13
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f52011c68c9d9e630800000000000000
+      internalID: 3956933202451432031
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wizardshit_20
+      rect:
+        serializedVersion: 2
+        x: 465
+        y: 367
+        width: 47
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 225a107f854dc8010800000000000000
+      internalID: 1192561479912629538
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wizardshit_21
+      rect:
+        serializedVersion: 2
+        x: 486
+        y: 388
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ee36749f697aac20800000000000000
+      internalID: 3218518403848748774
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wizardshit_22
+      rect:
+        serializedVersion: 2
+        x: 390
+        y: 334
+        width: 30
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 490011c90fecbeee0800000000000000
+      internalID: -1230662540349865836
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wizardshit_23
+      rect:
+        serializedVersion: 2
+        x: 423
+        y: 350
+        width: 12
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 66bc43614eede8ad0800000000000000
+      internalID: -2697974055541879962
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wizardshit_24
+      rect:
+        serializedVersion: 2
+        x: 434
+        y: 358
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 898b5feed5e89b010800000000000000
+      internalID: 1205150909390502040
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wizardshit_25
+      rect:
+        serializedVersion: 2
+        x: 457
+        y: 356
+        width: 12
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 310e027178af31190800000000000000
+      internalID: -7992769455536938989
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wizardshit_26
+      rect:
+        serializedVersion: 2
+        x: 466
+        y: 347
+        width: 27
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e3c0d75589d4013d0800000000000000
+      internalID: -3238002815414760386
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wizardshit_27
+      rect:
+        serializedVersion: 2
+        x: 399
+        y: 327
+        width: 17
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a8f96573d77df59f0800000000000000
+      internalID: -477426102678675574
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wizardshit_28
+      rect:
+        serializedVersion: 2
+        x: 412
+        y: 322
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f4553fea1838fdc60800000000000000
+      internalID: 7845133668911895887
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wizardshit_29
+      rect:
+        serializedVersion: 2
+        x: 417
+        y: 324
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c31e71995dce585b0800000000000000
+      internalID: -5366622978801409732
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wizardshit_30
+      rect:
+        serializedVersion: 2
+        x: 439
+        y: 327
+        width: 31
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d6721907eaea211a0800000000000000
+      internalID: -6840212819786258579
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wizardshit_31
+      rect:
+        serializedVersion: 2
+        x: 444
+        y: 308
+        width: 29
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dac8499fa7b672d90800000000000000
+      internalID: -7122606109745705811
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wizardshit_32
+      rect:
+        serializedVersion: 2
+        x: 445
+        y: 320
+        width: 15
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 769b08bde4223a7b0800000000000000
+      internalID: -5214286221479462553
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wizardshit_33
+      rect:
+        serializedVersion: 2
+        x: 404
+        y: 268
+        width: 35
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e9eb1033e50d8f20800000000000000
+      internalID: 3426401364821666275
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wizardshit_34
+      rect:
+        serializedVersion: 2
+        x: 413
+        y: 309
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2a43c367c5ecfbe10800000000000000
+      internalID: 2215716438205543586
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wizardshit_35
+      rect:
+        serializedVersion: 2
+        x: 449
+        y: 284
+        width: 9
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 902f20d7e70eaef50800000000000000
+      internalID: 6911583412021293577
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wizardshit_36
+      rect:
+        serializedVersion: 2
+        x: 365
+        y: 148
+        width: 97
+        height: 100
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b3e95710d3c4ebef0800000000000000
+      internalID: -90551117599629765
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wizardshit_37
+      rect:
+        serializedVersion: 2
+        x: 414
+        y: 245
+        width: 21
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e17036ac2cb07d870800000000000000
+      internalID: 8707441335791191838
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wizardshit_38
+      rect:
+        serializedVersion: 2
+        x: 459
+        y: 166
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 40eb74604b006d300800000000000000
+      internalID: 276409200329342468
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wizardshit_39
+      rect:
+        serializedVersion: 2
+        x: 407
+        y: 145
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a306f0d8a84d59fe0800000000000000
+      internalID: -1182805635577716678
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wizardshit_40
+      rect:
+        serializedVersion: 2
+        x: 91
+        y: 44
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e955fa3c53f69f9c0800000000000000
+      internalID: -3892958126178085474
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wizardshit_41
+      rect:
+        serializedVersion: 2
+        x: 110
+        y: 9
+        width: 89
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b103e8870dec6cb0800000000000000
+      internalID: -4869256480477216328
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wizardshit_42
+      rect:
+        serializedVersion: 2
+        x: 197
+        y: 37
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ccf86435a5ad06720800000000000000
+      internalID: 2837507846722457548
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wizardshit_43
+      rect:
+        serializedVersion: 2
+        x: 198
+        y: 44
+        width: 16
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 472518eba3de1b820800000000000000
+      internalID: 2932385668954935924
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wizardshit_44
+      rect:
+        serializedVersion: 2
+        x: 213
+        y: 42
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd6ddae479c46fe80800000000000000
+      internalID: -8145238663309175077
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wizardshit_45
+      rect:
+        serializedVersion: 2
+        x: 223
+        y: 30
+        width: 25
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3db686409ad455160800000000000000
+      internalID: 7013597383018179539
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wizardshit_46
+      rect:
+        serializedVersion: 2
+        x: 240
+        y: 44
+        width: 23
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 79f270b7217eb6c30800000000000000
+      internalID: 4353827531343212439
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wizardshit_47
+      rect:
+        serializedVersion: 2
+        x: 254
+        y: 38
+        width: 13
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fbeb6c3ebd1d5e8f0800000000000000
+      internalID: -511772240287187265
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wizardshit_48
+      rect:
+        serializedVersion: 2
+        x: 301
+        y: 39
+        width: 13
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9aa2639c852b0bef0800000000000000
+      internalID: -94379497772143959
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wizardshit_49
+      rect:
+        serializedVersion: 2
+        x: 302
+        y: 38
+        width: 30
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: accba5fd17c9333a0800000000000000
+      internalID: -6686829008822551350
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wizardshit_50
+      rect:
+        serializedVersion: 2
+        x: 341
+        y: 37
+        width: 12
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 67b7ba21053b67460800000000000000
+      internalID: 7239170607536634742
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wizardshit_51
+      rect:
+        serializedVersion: 2
+        x: 360
+        y: 39
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a4cff98d28ce0a180800000000000000
+      internalID: -9106018399818875830
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wizardshit_52
+      rect:
+        serializedVersion: 2
+        x: 92
+        y: 31
+        width: 16
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bff421d0430772190800000000000000
+      internalID: -7987292045258371077
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wizardshit_53
+      rect:
+        serializedVersion: 2
+        x: 104
+        y: 25
+        width: 14
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a8d58ef7ec7ea1600800000000000000
+      internalID: 439918787717258634
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wizardshit_54
+      rect:
+        serializedVersion: 2
+        x: 264
+        y: 24
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dbd2e3d8298056570800000000000000
+      internalID: 8459176900613254589
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wizardshit_55
+      rect:
+        serializedVersion: 2
+        x: 274
+        y: 26
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e2cfb04ea42532b0800000000000000
+      internalID: -5605533830363495707
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wizardshit_56
+      rect:
+        serializedVersion: 2
+        x: 328
+        y: 26
+        width: 15
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e6ecef96e76b6b500800000000000000
+      internalID: 411717070011420270
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wizardshit_57
+      rect:
+        serializedVersion: 2
+        x: 362
+        y: 32
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7cf6a55498a2d32d0800000000000000
+      internalID: -3297432583102894137
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wizardshit_58
+      rect:
+        serializedVersion: 2
+        x: 366
+        y: 31
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 82f563a9b32629c90800000000000000
+      internalID: -7164556049063190744
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wizardshit_59
+      rect:
+        serializedVersion: 2
+        x: 379
+        y: 31
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be90d9e90a2573b90800000000000000
+      internalID: -7262245024302298645
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wizardshit_60
+      rect:
+        serializedVersion: 2
+        x: 140
+        y: 13
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: adea2828a6e1e3060800000000000000
+      internalID: 6935013919002111706
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wizardshit_61
+      rect:
+        serializedVersion: 2
+        x: 269
+        y: 4
+        width: 12
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 223c12ecb7eb26400800000000000000
+      internalID: 316024362817930018
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wizardshit_62
+      rect:
+        serializedVersion: 2
+        x: 353
+        y: 8
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b65c710d25c19d1f0800000000000000
+      internalID: -1019752698618591893
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wizardshit_63
+      rect:
+        serializedVersion: 2
+        x: 83
+        y: 1
+        width: 12
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 643e687cde7e465e0800000000000000
+      internalID: -1917152532912217274
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wizardshit_64
+      rect:
+        serializedVersion: 2
+        x: 157
+        y: 4
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b861c4348211bed90800000000000000
+      internalID: -7067536325602437493
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wizardshit_65
+      rect:
+        serializedVersion: 2
+        x: 298
+        y: 0
+        width: 18
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 110b1d6b5026cac90800000000000000
+      internalID: -7157237931117006831
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      wizardshit_0: -5947700163855202984
+      wizardshit_1: -3035640480976732694
+      wizardshit_10: -9167941386596572329
+      wizardshit_11: -394676611474940744
+      wizardshit_12: -8204020586504504887
+      wizardshit_13: -3330834542227465736
+      wizardshit_14: -326884961541205430
+      wizardshit_15: 2935675763249022495
+      wizardshit_16: -3178789588003570136
+      wizardshit_17: 3747852382763808572
+      wizardshit_18: -2476307883160411312
+      wizardshit_19: 3956933202451432031
+      wizardshit_2: -2686771802629621143
+      wizardshit_20: 1192561479912629538
+      wizardshit_21: 3218518403848748774
+      wizardshit_22: -1230662540349865836
+      wizardshit_23: -2697974055541879962
+      wizardshit_24: 1205150909390502040
+      wizardshit_25: -7992769455536938989
+      wizardshit_26: -3238002815414760386
+      wizardshit_27: -477426102678675574
+      wizardshit_28: 7845133668911895887
+      wizardshit_29: -5366622978801409732
+      wizardshit_3: -4593837929080886657
+      wizardshit_30: -6840212819786258579
+      wizardshit_31: -7122606109745705811
+      wizardshit_32: -5214286221479462553
+      wizardshit_33: 3426401364821666275
+      wizardshit_34: 2215716438205543586
+      wizardshit_35: 6911583412021293577
+      wizardshit_36: -90551117599629765
+      wizardshit_37: 8707441335791191838
+      wizardshit_38: 276409200329342468
+      wizardshit_39: -1182805635577716678
+      wizardshit_4: 3327043406025260269
+      wizardshit_40: -3892958126178085474
+      wizardshit_41: -4869256480477216328
+      wizardshit_42: 2837507846722457548
+      wizardshit_43: 2932385668954935924
+      wizardshit_44: -8145238663309175077
+      wizardshit_45: 7013597383018179539
+      wizardshit_46: 4353827531343212439
+      wizardshit_47: -511772240287187265
+      wizardshit_48: -94379497772143959
+      wizardshit_49: -6686829008822551350
+      wizardshit_5: 6425239305551641031
+      wizardshit_50: 7239170607536634742
+      wizardshit_51: -9106018399818875830
+      wizardshit_52: -7987292045258371077
+      wizardshit_53: 439918787717258634
+      wizardshit_54: 8459176900613254589
+      wizardshit_55: -5605533830363495707
+      wizardshit_56: 411717070011420270
+      wizardshit_57: -3297432583102894137
+      wizardshit_58: -7164556049063190744
+      wizardshit_59: -7262245024302298645
+      wizardshit_6: -3654656556931641546
+      wizardshit_60: 6935013919002111706
+      wizardshit_61: 316024362817930018
+      wizardshit_62: -1019752698618591893
+      wizardshit_63: -1917152532912217274
+      wizardshit_64: -7067536325602437493
+      wizardshit_65: -7157237931117006831
+      wizardshit_7: 6465591032929669966
+      wizardshit_8: -1438430901650000437
+      wizardshit_9: 2023837127965415372
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
